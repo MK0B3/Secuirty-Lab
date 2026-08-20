@@ -32,9 +32,7 @@ Prometheus on the Auditor **pulls** metrics from the Defender's exporters on a f
 
 ---
 
-## My contribution — Auditor (monitoring & detection)
-
-I owned the entire observability and detection stack:
+## — Auditor (monitoring & detection)
 
 - **Deployed Prometheus and Grafana** on an isolated monitoring VM, and configured Prometheus to scrape the Defender's Node exporter (OS metrics: CPU, memory, disk, network) and Apache exporter (web request metrics).
 - **Configured the Grafana data source** to query Prometheus, and built dashboards over `node_*` metrics — CPU, memory, disk, network — plus custom PromQL panels (e.g. `node_cpu_seconds_total`).
