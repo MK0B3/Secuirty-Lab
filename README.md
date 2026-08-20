@@ -2,9 +2,6 @@
 
 A three-machine virtual security lab built to demonstrate the full **attack → detect → alert** loop. A Kali attacker launches real intrusion techniques against a deliberately vulnerable Ubuntu web server, and a dedicated monitoring VM collects metrics, visualizes them, and raises alerts when malicious activity appears.
 
-> **Course:** CMPS243 (Computer & Network Security) · Three-person team
-> **My role:** Auditor — observability & detection layer
-
 ---
 
 ## Overview
